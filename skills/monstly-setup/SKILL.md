@@ -1,6 +1,6 @@
 ---
 name: monstly-setup
-description: Onboard a website in Monstly over MCP: check setup status, confirm business facts, install the cookieless AI visitor beacon and IndexNow key file, verify live, and trigger the baseline AI visibility check.
+description: "Onboard a website in Monstly over MCP: check setup status, confirm business facts, install the cookieless AI visitor beacon and IndexNow key file, verify live, and trigger the baseline AI visibility check."
 metadata:
   homepage: https://monstly.com/mcp
 ---

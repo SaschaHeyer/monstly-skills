@@ -1,6 +1,6 @@
 ---
 name: monstly-ai-visibility
-description: Audit how ChatGPT, Gemini, Google AI Mode, and AI Overviews mention and cite your brand via Monstly MCP, diagnose wrong-fact alerts against your confirmed business profile, and ship verified on-page fixes.
+description: "Audit how ChatGPT, Gemini, Google AI Mode, and AI Overviews mention and cite your brand via Monstly MCP, diagnose wrong-fact alerts against your confirmed business profile, and ship verified on-page fixes."
 metadata:
   homepage: https://monstly.com/mcp
 ---

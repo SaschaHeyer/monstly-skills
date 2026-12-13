@@ -1,6 +1,6 @@
 ---
 name: monstly-competitor-gaps
-description: Find high-intent IMPROVE vs. NEW content gaps from approved competitors' sitemaps and keywords using Monstly MCP, with built-in Google Search Console cannibalization checks.
+description: "Find high-intent IMPROVE vs. NEW content gaps from approved competitors' sitemaps and keywords using Monstly MCP, with built-in Google Search Console cannibalization checks."
 metadata:
   homepage: https://monstly.com/mcp
 ---

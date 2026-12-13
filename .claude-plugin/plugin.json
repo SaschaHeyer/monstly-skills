@@ -1,5 +1,5 @@
 {
-  "name": "monstly",
+  "name": "monstly-seo",
   "version": "1.0.0",
   "description": "6 official Monstly MCP workflow skills for Google SEO, AI search visibility (ChatGPT, Gemini, Claude, AI Mode), Rank-Guard safe edits, and rolling impact tracking.",
   "author": {
@@ -18,5 +18,7 @@
     "monstly",
     "technical-seo",
     "google-search-console"
-  ]
+  ],
+  "privacyPolicyUrl": "https://monstly.com/privacy",
+  "icon": ".claude-plugin/icon.png"
 }

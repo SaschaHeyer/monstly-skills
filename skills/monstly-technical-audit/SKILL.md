@@ -1,6 +1,6 @@
 ---
 name: monstly-technical-audit
-description: Run Monstly's live 100-page Technical SEO Site Crawl, AI crawler robots.txt audit, XML image sitemap check, and Google/Brave/Bing index inspection over MCP, then fix broken links, bad redirects, accidental noindex, and missing tags.
+description: "Run Monstly's live 100-page Technical SEO Site Crawl, AI crawler robots.txt audit, XML image sitemap check, and Google/Brave/Bing index inspection over MCP, then fix broken links, bad redirects, accidental noindex, and missing tags."
 metadata:
   homepage: https://monstly.com/mcp
 ---

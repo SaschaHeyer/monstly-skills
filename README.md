@@ -25,26 +25,17 @@ claude mcp add --transport http monstly https://api.monstly.com/mcp
 }
 ```
 
-### 2. Install the 6 Skills
+### 2. Install the Plugin
 
 **Claude Code Plugin Marketplace:**
-```bash
+```text
 /plugin marketplace add SaschaHeyer/monstly-skills
-/plugin install monstly@monstly
+/plugin install monstly-seo@monstly
 ```
 
 **Gemini CLI Extension:**
-```bash
+```text
 gemini extensions install https://github.com/SaschaHeyer/monstly-skills
-```
-
-**Shell installer (Claude Code, Cursor, Codex, or project-local):**
-```bash
-git clone --depth 1 https://github.com/SaschaHeyer/monstly-skills.git
-bash monstly-skills/install.sh          # ~/.claude/skills (default)
-bash monstly-skills/install.sh --cursor # ~/.cursor/skills
-bash monstly-skills/install.sh --codex  # ~/.codex/skills
-bash monstly-skills/install.sh --agents # ~/.agents/skills
 ```
 
 ## Included Skills (6)
@@ -63,4 +54,5 @@ bash monstly-skills/install.sh --agents # ~/.agents/skills
 - **Website & 7-day free trial:** https://monstly.com
 - **MCP Setup Guide:** https://monstly.com/mcp
 - **Auto Modes (GitHub PRs & WordPress):** https://monstly.com/autopilot
+- **Privacy Policy:** https://monstly.com/privacy
 - **Live AI Citation Benchmark Data:** https://monstly.com/data

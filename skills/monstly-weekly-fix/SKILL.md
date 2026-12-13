@@ -1,6 +1,6 @@
 ---
 name: monstly-weekly-fix
-description: Run Monstly's weekly SEO & AI visibility workflow over MCP: fetch the #1 safe priority (wrong AI fact, critical technical issue, or striking-distance page), apply a Rank-Guard safe code change, verify build, and record it for IndexNow and rolling 28-day measurement.
+description: "Run Monstly's weekly SEO & AI visibility workflow over MCP: fetch the #1 safe priority (wrong AI fact, critical technical issue, or striking-distance page), apply a Rank-Guard safe code change, verify build, and record it for IndexNow and rolling 28-day measurement."
 metadata:
   homepage: https://monstly.com/mcp
 ---

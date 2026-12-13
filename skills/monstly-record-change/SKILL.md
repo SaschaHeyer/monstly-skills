@@ -1,6 +1,6 @@
 ---
 name: monstly-record-change
-description: Record a shipped SEO or AI visibility page update in Monstly over MCP so Monstly verifies it live, pings IndexNow, watches for rank drops, and measures rolling Day 1 to 28 Google clicks, position, and AI visitor arrivals.
+description: "Record a shipped SEO or AI visibility page update in Monstly over MCP so Monstly verifies it live, pings IndexNow, watches for rank drops, and measures rolling Day 1 to 28 Google clicks, position, and AI visitor arrivals."
 metadata:
   homepage: https://monstly.com/mcp
 ---

@@ -2,8 +2,12 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.monstly/mcp",
   "title": "Monstly SEO & AI Visibility",
-  "description": "Live Google Search Console data, 4-engine AI visibility checks, wrong-fact alerts, 100-page technical SEO crawls, Rank-Guard protected pages, and rolling 28-day change tracking.",
+  "description": "Live Google Search Console, 4-engine AI visibility, 100-page SEO crawl & Rank-Guard fixes.",
   "websiteUrl": "https://monstly.com",
+  "repository": {
+    "url": "https://github.com/SaschaHeyer/monstly-skills",
+    "source": "github"
+  },
   "version": "1.0.0",
   "remotes": [
     {

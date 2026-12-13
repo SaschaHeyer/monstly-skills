@@ -1,0 +1,22 @@
+{
+  "name": "monstly",
+  "version": "1.0.0",
+  "description": "6 official Monstly MCP workflow skills for Google SEO, AI search visibility (ChatGPT, Gemini, Claude, AI Mode), Rank-Guard safe edits, and rolling impact tracking.",
+  "author": {
+    "name": "Monstly",
+    "url": "https://monstly.com"
+  },
+  "homepage": "https://monstly.com/mcp",
+  "repository": "https://github.com/SaschaHeyer/monstly-skills",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "aeo",
+    "geo",
+    "ai-search",
+    "mcp",
+    "monstly",
+    "technical-seo",
+    "google-search-console"
+  ]
+}

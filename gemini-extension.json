@@ -1,0 +1,10 @@
+{
+  "name": "monstly-skills",
+  "version": "1.0.0",
+  "description": "Official Monstly MCP workflow skills for Google SEO, AI search visibility, Rank-Guard safe edits, and rolling impact tracking.",
+  "mcpServers": {
+    "monstly": {
+      "httpUrl": "https://api.monstly.com/mcp"
+    }
+  }
+}

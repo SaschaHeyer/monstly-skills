@@ -1,0 +1,31 @@
+{
+  "name": "monstly",
+  "owner": {
+    "name": "Monstly",
+    "email": "hello@monstly.com"
+  },
+  "metadata": {
+    "description": "Official Monstly MCP workflow skills for Google SEO and AI search visibility.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "monstly",
+      "source": "./",
+      "description": "6 thin MCP workflow skills for Monstly: site onboarding, weekly SEO/AI fixes, 4-engine AI visibility & wrong-fact defense, 100-page technical SEO crawl, competitor gap execution, and rolling 28-day impact tracking.",
+      "version": "1.0.0",
+      "category": "marketing",
+      "homepage": "https://monstly.com/mcp",
+      "keywords": [
+        "seo",
+        "aeo",
+        "geo",
+        "ai-search",
+        "mcp",
+        "monstly",
+        "technical-seo",
+        "google-search-console"
+      ]
+    }
+  ]
+}

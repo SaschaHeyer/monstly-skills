@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.monstly/mcp",
+  "title": "Monstly SEO & AI Visibility",
+  "description": "Live Google Search Console data, 4-engine AI visibility checks, wrong-fact alerts, 100-page technical SEO crawls, Rank-Guard protected pages, and rolling 28-day change tracking.",
+  "websiteUrl": "https://monstly.com",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.monstly.com/mcp"
+    }
+  ]
+}

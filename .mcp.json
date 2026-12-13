@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "monstly": {
+      "type": "http",
+      "url": "https://api.monstly.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "monstly",
+  "displayName": "Monstly",
+  "version": "1.0.0",
+  "description": "Connect your coding agent to Monstly for live Google Search Console clicks and rankings, 4-engine AI visibility checks, wrong-fact alerts, 100-page technical SEO crawls, and Rank-Guard safe fixes.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Monstly",
+    "url": "https://monstly.com"
+  },
+  "homepage": "https://monstly.com/mcp",
+  "repository": "https://github.com/SaschaHeyer/monstly-skills",
+  "suggestedPrompts": [
+    "Run my weekly Monstly SEO and AI visibility check and ship the top safe fix",
+    "Audit my site with Monstly technical SEO crawl and fix any broken links or missing tags",
+    "Check what ChatGPT, Gemini, and Google AI get wrong about my product and fix it"
+  ]
+}
